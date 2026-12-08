@@ -660,4 +660,4 @@ Best for:
 
 # Completed:
 
-![Certificate of Completion](./cluade101.pdf)
+[Certificate of Completion](./claude101.pdf)
